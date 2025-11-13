@@ -1,0 +1,9 @@
+<apex:page standardController="Account" renderAs="pdf">
+  <!-- Begin Default Content REMOVE THIS -->
+  <h1>Hello {!$User.FirstName}</h1>
+  <p>
+  <h2>Estas viendo la cuenta con nombre: {!Account.Name}</h2>
+  </p>
+
+  <!-- End Default Content REMOVE THIS -->
+</apex:page>

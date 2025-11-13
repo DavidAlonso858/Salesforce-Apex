@@ -1,0 +1,9 @@
+<apex:page standardController="Contact" lightningStylesheets="true">
+    <apex:pageBlock title="Pocos detalles">
+       <apex:pageBlockSection title="Datos del contacto" columns="2">
+           <apex:outputField value="{!Contact.Id}"/>
+           <apex:outputField value="{!Contact.Name}"/>
+           <apex:outputField value="{!Contact.OwnerId}"/>
+       </apex:pageBlockSection>
+   </apex:pageBlock>
+</apex:page>
